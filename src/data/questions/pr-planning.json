@@ -1,0 +1,96 @@
+{
+  "category": {
+    "id": "pr-planning",
+    "name": "PR計画",
+    "description": "PRプログラムの立案・実施・評価のプロセス",
+    "color": "green",
+    "order": 2
+  },
+  "questions": [
+    {
+      "id": "ppl-001",
+      "categoryId": "pr-planning",
+      "subCategory": "PRプロセス",
+      "text": "PRプログラムの実施プロセスをR-A-C-Eモデルで表した場合、正しい順序を選びなさい。",
+      "choices": [
+        { "key": "A", "text": "Research（調査）→ Action（行動）→ Communication（伝達）→ Evaluation（評価）" },
+        { "key": "B", "text": "Action（行動）→ Research（調査）→ Communication（伝達）→ Evaluation（評価）" },
+        { "key": "C", "text": "Communication（伝達）→ Research（調査）→ Action（行動）→ Evaluation（評価）" },
+        { "key": "D", "text": "Research（調査）→ Communication（伝達）→ Action（行動）→ Evaluation（評価）" },
+        { "key": "E", "text": "Evaluation（評価）→ Research（調査）→ Action（行動）→ Communication（伝達）" }
+      ],
+      "correctKey": "A",
+      "explanation": "R-A-C-Eモデルは①Research（リサーチ・状況分析）→②Action（行動計画・目標設定）→③Communication（コミュニケーション活動の実施）→④Evaluation（評価・効果測定）の順序です。まず現状調査から始め、行動計画を立て、実施し、最後に評価するという論理的な流れです。",
+      "difficulty": "intermediate",
+      "tags": ["RACEモデル", "PRプロセス", "計画立案"]
+    },
+    {
+      "id": "ppl-002",
+      "categoryId": "pr-planning",
+      "subCategory": "メディアリレーションズ",
+      "text": "メディアリレーションズにおけるプレスリリースの作成について、最も適切な説明を選びなさい。",
+      "choices": [
+        { "key": "A", "text": "プレスリリースは自社の宣伝文句を多用し、製品の優秀性を前面に押し出して作成すべきである" },
+        { "key": "B", "text": "プレスリリースは逆三角形構造を基本とし、最も重要な情報（5W1H）を冒頭に記載する" },
+        { "key": "C", "text": "プレスリリースの分量は長いほど良く、詳細な背景情報を詳述することが望ましい" },
+        { "key": "D", "text": "プレスリリースは特定のメディアとの排他的な関係構築のため、一社のみに提供する" },
+        { "key": "E", "text": "プレスリリースには価格情報や競合比較を必ず含めることが業界標準とされている" }
+      ],
+      "correctKey": "B",
+      "explanation": "プレスリリースの基本構造は「逆三角形」です。冒頭（リード）にニュースとして最も重要な事実（Who, What, When, Where, Why, How）を集約し、後に詳細情報・背景情報を記載します。記者が記事として使いやすく、かつ重要情報が埋没しない形式です。宣伝的な表現は記者に敬遠され、掲載機会を減らします。",
+      "difficulty": "basic",
+      "tags": ["プレスリリース", "メディアリレーションズ", "逆三角形", "5W1H"]
+    },
+    {
+      "id": "ppl-003",
+      "categoryId": "pr-planning",
+      "subCategory": "効果測定",
+      "text": "PR活動の効果測定指標として、「AVE（Advertising Value Equivalency：広告換算値）」の問題点として最も適切な説明を選びなさい。",
+      "choices": [
+        { "key": "A", "text": "AVEはコスト計算が複雑すぎて実務での活用が難しい" },
+        { "key": "B", "text": "AVEはPRの質的な価値（信頼性・論調・受け手への影響）を反映せず、真のPR効果を測定できない" },
+        { "key": "C", "text": "AVEは国際基準として認められていないため、国内でのみ使用可能な指標である" },
+        { "key": "D", "text": "AVEはデジタルメディアには対応しておらず、印刷媒体のみで使用できる" },
+        { "key": "E", "text": "AVEは広告費と比較するため、PRの費用対効果を高く見せすぎる傾向がある" }
+      ],
+      "correctKey": "B",
+      "explanation": "AVEはPR掲載面積・時間を広告費に換算する手法ですが、国際PR計測・評価バルセロナ原則（Barcelona Principles）では「AVEはPRの価値を測定しない」として使用を否定しています。PRはジャーナリスト・編集者による第三者評価を含むため、広告とは本質的に異なる価値を持ちます。論調（ポジティブ/ネガティブ）、信頼性、受け手の行動変容こそが真の効果指標です。",
+      "difficulty": "advanced",
+      "tags": ["AVE", "効果測定", "バルセロナ原則", "KPI"]
+    },
+    {
+      "id": "ppl-004",
+      "categoryId": "pr-planning",
+      "subCategory": "ターゲット設定",
+      "text": "PRプログラムにおけるターゲットオーディエンスの設定について、最も適切な説明を選びなさい。",
+      "choices": [
+        { "key": "A", "text": "ターゲットは「できる限り広く全国民」に設定することで、最大のPR効果が得られる" },
+        { "key": "B", "text": "ターゲットはすべてのステークホルダーに対して同一のメッセージを一律に届けるべきである" },
+        { "key": "C", "text": "ターゲットごとのニーズ・関心・メディア接触行動を把握し、適切なメッセージとチャネルを選定する" },
+        { "key": "D", "text": "ターゲットは最終消費者（一般生活者）に限定し、BtoB企業はターゲット設定不要である" },
+        { "key": "E", "text": "ターゲット設定は広告部門の責任であり、PR担当者は関与しない" }
+      ],
+      "correctKey": "C",
+      "explanation": "効果的なPRプログラムには精緻なターゲット設定が不可欠です。各ターゲットグループ（顧客、メディア、投資家、従業員など）は異なるニーズ・関心・情報接触行動を持つため、それぞれに最適化したメッセージ（What to say）とチャネル（Where to say）を組み合わせます。「すべての人に同じメッセージ」は誰にも響かないPRになりがちです。",
+      "difficulty": "basic",
+      "tags": ["ターゲット設定", "オーディエンス", "メッセージ設計", "チャネル選定"]
+    },
+    {
+      "id": "ppl-005",
+      "categoryId": "pr-planning",
+      "subCategory": "マーケティングPR",
+      "text": "IMC（Integrated Marketing Communications：統合マーケティングコミュニケーション）における広報・PRの役割として、最も適切なものを選びなさい。",
+      "choices": [
+        { "key": "A", "text": "IMCではPRは広告の補完手段として位置づけられ、主体的な役割は担わない" },
+        { "key": "B", "text": "PRはIMCの構成要素の一つとして、ブランドの信頼性構築・第三者評価獲得に貢献する" },
+        { "key": "C", "text": "IMCではすべての活動を広告会社が統括するため、PR会社の関与は不要となる" },
+        { "key": "D", "text": "PRはIMCにおいて唯一の有効なコミュニケーション手段として位置づけられている" },
+        { "key": "E", "text": "IMCとPRは相互に独立した概念であり、統合されることは想定されていない" }
+      ],
+      "correctKey": "B",
+      "explanation": "IMCとは、広告・PR・販売促進・ダイレクトマーケティング・デジタルなど多様なコミュニケーション手段を統合し、一貫したブランドメッセージを届けるアプローチです。PRはIMCの重要な構成要素として、信頼性の高いEarned Mediaの獲得、ステークホルダーとの関係構築を担い、広告では達成しにくいブランドの信頼性向上に貢献します。",
+      "difficulty": "intermediate",
+      "tags": ["IMC", "統合マーケティング", "マーケティングPR", "ブランド"]
+    }
+  ]
+}
